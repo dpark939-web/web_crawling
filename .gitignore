@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# uv / venv
+.venv/
+
+# 크롤러 실행 산출물 (재생성 가능한 데이터)
+*.csv
+failed_items.log
+
+# 조사/디버그용 임시 스크립트
+_debug_*
+_explore_*
+
+# 로그
+*.log
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
